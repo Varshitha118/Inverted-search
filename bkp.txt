@@ -1,0 +1,12 @@
+#0;are;1;f1.txt;1;#
+#5;full;1;f3.txt;2;#
+#6;good;1;f2.txt;1;#
+#7;how;1;f1.txt;1;#
+#7;hii;2;f2.txt;1;f1.txt;1;#
+#9;joy;1;f3.txt;1;#
+#12;morning;1;f2.txt;1;#
+#14;of;1;f3.txt;1;#
+#22;world;1;f3.txt;1;#
+#24;you;1;f1.txt;1;#
+#26;567;1;f3.txt;1;#
+#27;:@&;1;f2.txt;1;#
